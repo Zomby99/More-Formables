@@ -1,0 +1,39 @@
+NGF = {
+	color = rgb { 75 130 135 }
+
+	culture_definition = brandenburgish
+	religion_definition = protestant
+}
+
+SGF = {
+	color = rgb { 0 180 255 }
+	culture_definition = danube_bavarian
+	religion_definition = catholic
+}
+
+AUH = {
+	color = rgb { 220 220 220 }
+
+	culture_definition = danube_bavarian
+	religion_definition = catholic
+}
+
+AUE = {
+	color = rgb { 220 220 220 }
+
+	culture_definition = danube_bavarian
+	religion_definition = catholic
+}
+
+ANGE = {
+	color = rgb { 200 50 150 }
+
+	culture_definition = english
+	religion_definition = catholic
+}
+
+FRK = {
+	color = rgb { 30 20 130 }
+	culture_definition = french
+	religion_definition = catholic
+}

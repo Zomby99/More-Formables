@@ -1,0 +1,103 @@
+﻿namespace = flavor_gcth
+
+flavor_gcth.1 = {	#Reintegration of nova carthage
+	type = country_event
+	fire_only_once = yes
+	title = flavor_gcth.1.title
+	desc = flavor_gcth.1.desc
+
+	fire_only_once = yes
+	dynamic_historical_event = {
+		tag = GCTH
+		from = 1300.1.1
+		to = 1800.1.1
+		monthly_chance = 5
+	}
+
+	illustration_tags = {
+		10 = happy
+		10 = exterior
+	}
+
+	trigger = {
+		owns = location:cartagena
+		location:cartagena = {
+			integration_level = core
+		}
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:burghers_estate background = estate_type:burghers_estate }
+	}
+
+	option = {
+		name = flavor_gcth.1.a
+		add_prestige = prestige_mild_bonus
+		add_country_modifier = {
+			modifier = nova_qart_hadast_legacy
+			years = -1
+		}
+		location:cartagena = {
+			if = {
+				limit = {
+					location_rank = location_rank:rural_settlement
+				}
+				change_location_rank = location_rank:town
+			}
+			else = {
+				location:cartagena = {
+					change_development = development_severe_bonus
+					change_prosperity = prosperity_severe_bonus
+				}
+			}
+			rename_location = nova_qart_hadast
+		}
+	}
+
+}
+
+flavor_gcth.2 = { #reopening of the iberian silver mine in nova carthage
+	type = country_event
+	title = flavor_gcth.2.title
+	desc = flavor_gcth.2.desc
+
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_silver.dds"
+
+	fire_only_once = yes
+	dynamic_historical_event = {
+		tag = GCTH
+		from = 1300.1.1
+		to = 1800.1.1
+		monthly_chance = 2
+	}
+
+	trigger = {
+		has_or_had_tag = GCTH
+		owns = location:cartagena
+	}
+
+	immediate = {
+		location:cartagena = {
+			save_scope_as = target_location
+		}
+	}
+
+	option = {
+		name = flavor_gcth.2.a
+		location:cartagena = {
+			change_raw_material = goods:silver
+		}
+		add_gold = {
+			value = root.monthly_income_trade_and_tax
+			divide = {
+				value = ruler_or_regent.adm
+				divide = 10
+			}
+			multiply = -12
+		}
+	}
+	option = {
+		name = flavor_gcth.2.b
+		add_stability = stability_mild_bonus
+	}
+}

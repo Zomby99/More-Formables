@@ -1,0 +1,32 @@
+﻿l_german:
+ 
+ NGF: "Norddeutsche Bund"
+ NGF_ADJ: "Norddeutsch"
+ NGF_f: "Norddeutscher Bund"
+ NGF_THE: "der "
+
+ SGF: "Süddeutscher Bund"
+ SGF_ADJ: "Süddeutsch"
+ SGF_f: "Süddeutscher Bund"
+ SGF_THE: "der "
+ 
+ AUH: "Österreich-Ungarn"
+ AUH_ADJ: "Österreichisch-Ungarisch"
+ AUH_f: "Österreich-Ungarn"
+ 
+ AUE: "Kaisertum Österreich"
+ AUE_ADJ: "Österreichisch"
+ AUE_f: "Kaisertum Österreich"
+ AUE_THE: "das "
+
+ GCTH: "Groß-Karthago"
+ GCTH_ADJ: "Groß-Karthagisch"
+ GCTH_f: "Groß-Karthago"
+ 
+ ANGE: "Angevinisches Reich"
+ ANGE_ADJ: "Angevinisch"
+ ANGE_f: "Angevinisches Reich"
+ 
+ FRK: "Fränkisches Reich"
+ FRK_ADJ: "Fränkisch"
+ FRK_f: "Fränkisches Reich"

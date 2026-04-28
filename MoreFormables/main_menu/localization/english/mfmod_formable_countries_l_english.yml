@@ -1,0 +1,32 @@
+﻿l_english:
+ 
+ NGF: "North German Confederation"
+ NGF_ADJ: "North German"
+ NGF_f: "North German Confederation"
+ NGF_THE: "$common_string_prefix_article$"
+
+ SGF: "South German Confederation"
+ SGF_ADJ: "South German"
+ SGF_f: "South German Confederation"
+ SGF_THE: "$common_string_prefix_article$"
+ 
+ AUH: "Austria-Hungary"
+ AUH_ADJ: "Austro-Hungarian"
+ AUH_f: "Austria-Hungary"
+ 
+ AUE: "Austrian Empire"
+ AUE_ADJ: "Austrian"
+ AUE_f: "Austrian Empire"
+ AUE_THE: "$common_string_prefix_article$"
+
+ GCTH: "Greater-Carthage"
+ GCTH_ADJ: "Greater-Carthaginian"
+ GCTH_f: "Greater-Carthage"
+ 
+ ANGE: "Angevin Empire"
+ ANGE_ADJ: "Angevin"
+ ANGE_f: "Angevin Empire"
+
+ FRK: "Francia"
+ FRK_ADJ: "Franican"
+ FRK_f: "Frankish Empire" 

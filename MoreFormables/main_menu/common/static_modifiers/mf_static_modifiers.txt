@@ -1,0 +1,15 @@
+﻿nova_qart_hadast_legacy = { #extra naval governor
+	game_data = {
+		category = country
+	}
+
+	num_naval_governors = 1
+}
+
+a_tale_of_two_kingdoms = {
+	game_data = {
+		category = country
+	}
+
+	num_naval_governors = 1
+}

@@ -1,0 +1,6 @@
+textured_emblem_texture_lists = {
+	textured_charge = {
+		1000 = "te_imperial_coa_empire_of_austria_01.dds"
+		1000 = "te_imperial_coa_empire_of_austria_02.dds"
+	}
+}

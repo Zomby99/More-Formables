@@ -1,0 +1,42 @@
+NGF = {
+flag_definition = {
+		coa = NGF
+		priority = 1
+}
+}
+
+SGF = {
+flag_definition = {
+		coa = SGF
+		priority = 1
+}
+}
+
+AUE = {
+flag_definition = {
+		coa = AUE
+		priority = 1
+}
+}
+
+AUH = {
+flag_definition = {
+		coa = AUH
+		priority = 1
+}
+}
+
+ANGE = {
+flag_definition = {
+		coa = ANGE
+		priority = 1
+	}
+}
+
+FRK = {
+	flag_definition = {
+		coa = FRK
+		priority = 1
+	}
+}
+

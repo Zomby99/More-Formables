@@ -1,0 +1,8 @@
+colors = {
+	map_AUE = rgb { 220 220 220 } 
+	map_AUH = rgb { 220 220 220 }
+	map_NGF = rgb { 75 130 135 }
+	map_SGF = rgb { 0 180 255 }
+	map_ANGE = rgb { 200 50 150 }
+	map_FRK = rgb { 30 20 130 }
+}

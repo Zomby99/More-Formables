@@ -1,0 +1,284 @@
+#Europe
+	NGF_f = {		#North German Confederation
+
+		level = 3
+		required_locations_fraction = 0.70
+		capital_required = no
+		rule = plausible
+		potential = {
+			culture = { has_culture_group = culture_group:german_group }
+		}
+		
+
+		allow = {
+		}
+		
+		name = NGF
+		flag = NGF
+		adjective = NGF_ADJ
+		tag = NGF
+		color = map_NGF
+		
+		regions = {
+			north_german_region
+		}
+
+		areas = {
+			silesia_area prussia_area
+		}
+
+		provinces = {
+			sonderjylland_province slesvig_province
+			naklo_province poznan_province koscian_province znin_province pyzdry_province gniezno_province arnskrone_province
+		}
+
+		locations = {
+			bydgoszcz inowroclaw
+		}
+
+		form_effect = {
+			limit = { country_rank_level < 3 }
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+			add_prestige = 20
+		}
+	}
+
+	SGF_f = {		#South German Confederation
+
+		level = 3
+		required_locations_fraction = 0.70
+		capital_required = no
+		rule = plausible
+		potential = {
+			culture = { has_culture_group = culture_group:german_group }
+		}
+		
+
+		allow = {
+		}
+		
+		name = SGF
+		flag = SGF
+		adjective = SGF_ADJ
+		tag = SGF
+		color = map_SGF
+		
+		regions = {
+			south_german_region
+		}
+
+		provinces = {
+			pays_messin_province sarregueminois_province
+		}
+
+		form_effect = {
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+			add_prestige = 10
+		}
+	}
+
+	AUH_f = {		#Austria Hungary
+
+		level = 4
+		required_locations_fraction = 0.75
+		capital_required = no
+		rule = historical
+		potential = {
+			OR = {
+				culture = culture:danube_bavarian
+				culture = culture:southern_bavarian
+				culture = culture:hungarian
+			}
+		}
+
+		allow = {
+		}
+		
+		name = AUH
+		flag = AUH
+		adjective = AUH_ADJ
+		tag = AUH
+		color = map_AUH
+
+		areas = {
+			austria_area upper_austria_area styria_area carinthia_area tirol_area salzburg_area slovenia_area croatia_area slavonia_area
+			transdanubia_area slovakia_area moravia_area bohemia_area north_alfold_area south_alfold_area transylvania_area veneto_area
+		}
+		form_effect = {
+			add_prestige = 20
+			set_country_rank_effect = { rank = country_rank:rank_empire }
+		}
+	}
+
+	AUE_f = {		#Austrian Empire
+
+		level = 4
+		required_locations_fraction = 0.75
+		capital_required = no
+		rule = historical
+		potential = {
+			OR = {
+				culture = culture:danube_bavarian
+				culture = culture:southern_bavarian
+			}
+		}
+
+		allow = {
+		}
+		
+		name = AUE
+		flag = AUE
+		adjective = AUE_ADJ
+		tag = AUE
+		color = map_AUE
+
+		areas = {
+			austria_area upper_austria_area styria_area carinthia_area tirol_area salzburg_area slovenia_area croatia_area slavonia_area
+			transdanubia_area slovakia_area moravia_area bohemia_area north_alfold_area south_alfold_area transylvania_area veneto_area
+		}
+		form_effect = {
+			add_prestige = 20
+			set_country_rank_effect = { rank = country_rank:rank_empire }
+		}
+	}
+
+	ANGE_f = {		#Angevin Empire
+		level = 4
+		required_locations_fraction = 0.8
+		rule = plausible
+
+		allow = {
+
+			trigger_if = {
+				c:FRA = { 
+					NOT = { has_presence_in = location:paris }
+					num_locations <= 10
+				}
+			}
+
+			situation:hundred_years_war = {
+				situation_has_ended = yes
+			}
+		
+
+		}
+
+		name = ANGE
+		flag = ANGE
+		adjective = ANGE_ADJ
+		tag = ANGE
+		color = map_ANGE
+
+		regions = {
+			great_britain_region ireland_region 
+		}
+
+		areas = {
+			brittany_area normandy_area anjou_area poitou_area guyenne_area gascony_area limousin_province auvergne_area
+		}
+
+		form_effect = {
+			add_prestige = 20
+			set_country_rank_effect = { rank = country_rank:rank_empire }
+			add_country_modifier = {
+				modifier = a_tale_of_two_kingdoms
+				years = -1
+			}
+		}
+	}
+
+	FRK_f = {		#Frankish Kingdom
+	level = 4
+	required_locations_fraction = 0.8
+	rule = plausible
+
+	potential = {
+		OR = {
+		culture = { has_culture_group = culture_group:french_group }
+		culture = culture:moselle_franconian
+		culture = culture:rhine_franconian
+		culture = culture:east_franconian
+		culture = culture:ripuarian_franconian
+		}
+	}
+
+	allow = {
+
+	}
+
+	name = FRK
+	flag = FRK
+	adjective = FRK_ADJ
+	tag = FRK
+	color = map_FRK
+
+	regions = {
+		france_region north_german_region south_german_region
+	}
+
+	areas = {
+		catalonia_area liguria_area piemonte_area lombardy_area emilia_area veneto_area tuscany_area marche_area lazio_area navarre_area slovenia_area
+	}
+
+	provinces = {
+		barbastro_province huesca_province istria_province
+	}
+
+	form_effect = {
+		set_country_rank_effect = { rank = country_rank:rank_empire }
+	}
+}
+
+#Africa
+
+	GCTH_f = {		#Greater Carthage
+		level = 4
+		required_locations_fraction = 0.7
+		rule = fantasy
+		
+		allow = {
+			owns = location:tunis
+		}
+
+		name = GCTH
+		flag = CTH
+		adjective = GCTH_ADJ
+		tag = GCTH
+		color = map_CTH
+		
+		areas = {
+			tunis_area tripolitania_area sicily_area algiers_area sardinia_area morocco_area andalusia_area granada_area murcia_area
+			valencia_area balearics_area
+		}
+
+		form_effect = {
+			if = { 
+				limit = { NOT = { capital = location:tunis } }
+				set_capital = location:tunis
+			}
+			location:tunis = {
+				rename_location = qart_hadaszt
+			}
+			set_country_rank_effect = { rank = country_rank:rank_empire }
+		}
+	}
+
+#Americas
+	#north america
+	#south america
+
+#Ozeania/Australia
+#Asia
+#ideas/To-do
+	#south america (tier 4/5)
+	#north america (tier 4/5)
+	#brasil (tier 3)
+	#south africa (tier 2)
+	#kuba (tier 2)
+	#united caribean (tier 3)
+	#australia (tier 2)
+	#gran columbia (tier 3) / maybe la plata or peru-boliva
+	#maybe middle america (tier 3)
+	#polenisan empire (tier 3/4) whole ozeania and historic polenisan territoryy (so from taiwan to easter island)
+	#celtic empire (tier 4/5) historic celtic land
+	#Alpine Confederation (tier 3)
