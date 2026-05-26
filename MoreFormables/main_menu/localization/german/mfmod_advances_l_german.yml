@@ -1,0 +1,12 @@
+﻿l_german:
+ land_of_the_mauntainpeople: "Land der Bergvölker"
+ land_of_the_mauntainpeople_desc: "Die Alpenföderation ist ein Land, das von seinem bergigen Terrain geprägt wurde."
+
+ restoration_of_the_holy_land: "Wiederherstellung des Heiligen Landes"
+ restoration_of_the_holy_land_desc: "Das Heilige Land soll wieder christlich werden."
+
+ breaching_the_serra_do_mar: "Durchbruch der Serra do Mar"
+ breaching_the_serra_do_mar_desc: "Die Serra do Mar ist eine Gebirgskette, die entlang der Küste Brasiliens verläuft. Sie ist eine natürliche Barriere, die die Entwicklung des inneren des Landes verhindert hat."
+
+ securing_the_frontier: "$frontier_fort$"
+ securing_the_frontier_desc: "$frontier_fort_desc$"

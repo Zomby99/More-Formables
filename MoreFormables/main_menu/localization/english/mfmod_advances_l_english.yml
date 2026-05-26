@@ -1,0 +1,12 @@
+﻿l_english:
+ land_of_the_mauntainpeople: "Land of the Mauntainpeople"
+ land_of_the_mauntainpeople_desc: "The Alpine Federation is a country that has been shaped by its mountainous terrain."
+
+ restoration_of_the_holy_land: "Restoration of the Holy Land"
+ restoration_of_the_holy_land_desc: "The Holy Land shall be once more christian."
+
+ breaching_the_serra_do_mar: "Breaching the Serra do Mar"
+ breaching_the_serra_do_mar_desc: "The Serra do Mar is a mountain range that runs along the coast of Brazil. It is a natural barrier that has prevented the development of the interior of the country."
+
+ securing_the_frontier: "$frontier_fort$"
+ securing_the_frontier_desc: "$frontier_fort_desc$"

@@ -37,3 +37,57 @@ FRK = {
 	culture_definition = french
 	religion_definition = catholic
 }
+
+YUG_f = {
+	color = rgb { 10 15 90 }
+	culture_definition = serbian
+	religion_definition = orthodoxy
+}
+
+BRAZ_f = {
+	color = rgb { 15 90 30 }
+	culture_definition = portuguese
+	religion_definition = catholic
+}
+
+CUB_f = {
+	color = rgb { 200 50 30 }
+	culture_definition = spanish
+	religion_definition = catholic
+}
+
+CAF_f = {
+	color = rgb { 60 180 200 }
+	culture_definition = spanish
+	religion_definition = catholic
+}
+
+SAF_f = {
+	color = rgb { 222 125 60 }
+	culture_definition = netherlandish
+	religion_definition = protestant
+}
+
+GCUL_f = {
+	color = rgb { 200 150 30 }
+	culture_definition = spanish
+	religion_definition = catholic
+}
+
+CARB_f = {
+	color = rgb {227 195 11}
+	culture_definition = spanish
+	religion_definition = catholic
+}
+
+CRU_f = {
+	color = rgb { 255 255 255 }
+	culture_definition = greek
+	religion_definition = orthodoxy
+}
+
+ALP_f = {
+	color = rgb { 196 182 177 }
+	culture_definition = high_alemanic
+	religion_definition = catholic
+}

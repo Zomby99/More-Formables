@@ -1,0 +1,23 @@
+﻿jungle_proximity_impact = {
+	percent=yes
+	color = bad
+	game_data={
+		category=country
+	}
+}
+
+forest_proximity_impact = {
+	percent=yes
+	color = bad
+	game_data={
+		category=country
+	}
+}
+
+woods_proximity_impact = {
+	percent=yes
+	color = bad
+	game_data={
+		category=country
+	}
+}

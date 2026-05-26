@@ -2,5 +2,8 @@ textured_emblem_texture_lists = {
 	textured_charge = {
 		1000 = "te_imperial_coa_empire_of_austria_01.dds"
 		1000 = "te_imperial_coa_empire_of_austria_02.dds"
+		1000 = "te_coa_kingdom_of_yugoslavia.dds"
+		1000 = "te_coa_flag_colony_brazil.dds"
+		1000 = "te_coa_gran_colombia.dds"
 	}
 }

@@ -90,3 +90,156 @@ FRK = {
 	}
 }
 
+YUG = {
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "red"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
+
+	textured_emblem = {
+		texture = "te_coa_kingdom_of_yugoslavia.dds"
+		instance = { position = { 0.5 0.5 } scale = { 0.7 0.7 } }
+	}
+}
+
+BRAZ = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	textured_emblem = {
+		texture = "te_coa_flag_colony_brazil.dds"
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+
+CUB = {
+	colored_emblem = {
+		texture = "ce_tricolor_stripes_horizontal_05.dds"
+		color1 = "white"
+		color2 = "blue"
+		color3 = "blue"
+	}
+
+	colored_emblem = {
+		texture = "ce_pile.dds"
+		color1 = "red"
+		instance = { position = { 0.25 0.5 } scale = { 0.5 1.0 } rotation = 90 }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_05.dds"
+		color1 = "white"
+		instance = { position = { 0.20 0.5 } scale = { 0.5 0.5 } }
+	}
+
+}
+
+CAF = {
+	pattern = "pattern_horizontal_bar_02.dds"
+	color1 = "white"
+	color2 = "light_blue"
+}
+
+SAF = {
+	pattern = "pattern_tricolor_horizontal_01.dds"
+	color1 = "orange"
+	color2 = "white"
+	color3 = "blue"
+
+	colored_emblem = {
+		texture = "ce_voc_monogram.dds"
+		color1 = "black"
+		instance = { position = { 0.5 0.5 } scale = { 0.5 0.5 } }
+	}
+}
+
+GCUL = {
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal_variant.dds"
+		color1 = "yellow"
+		color2 = "blue"
+		color3 = "red"
+	}
+
+	textured_emblem = {
+		texture = "te_coa_gran_colombia.dds"
+		instance = { position = { 0.5 0.5 } scale = { 0.5 0.5 } }
+	}
+}
+
+CARB = {
+	colored_emblem = {
+		texture = "ce_tricolor_stripes_horizontal_05.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "blue"
+	}
+
+		colored_emblem = {
+			texture = "ce_pile.dds"
+			color1 = "red"
+			instance = { position = { 0.25 0.5 } scale = { 0.5 1.0 } rotation = 90 }
+		}
+
+		colored_emblem = {
+			texture = "ce_stars_05_in_circle_07.dds"
+			color1 = "white"
+			instance = { position = { 0.20 0.5 } scale = { 0.5 0.5 } }
+		}
+	
+}
+
+CRU = {
+	colored_emblem = {
+		texture = "ce_quarterly_tricolor.dds"
+		color1 = "white"
+		color2 = "red"
+		color3 = "yellow"
+	}
+
+	colored_emblem = {
+		texture = "ce_cross_jerusalem.dds"
+		color1 = "yellow"
+		instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_cross_couped_voided.dds"
+		color1 = "yellow"
+		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_lion_rampant_shield.dds"
+		color1 = "red"
+		color2 = "yellow"
+		instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_roundel.dds"
+		color1 = "red"
+		instance = { position = { 0.85 0.65 } scale = { 0.25 0.25 }  }
+		instance = { position = { 0.65 0.65 } scale = { 0.25 0.25 }  }
+		instance = { position = { 0.75 0.85 } scale = { 0.25 0.25 }  }		
+	}	
+}
+
+ALP = {
+	pattern = "pattern_horizontal_bar_02.dds"
+	color1 = "blue"
+	color2 = "red"
+
+	colored_emblem = {
+		texture = "ce_cross_couped_shield.dds"
+		color1 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.3 0.3 } }
+	}
+}

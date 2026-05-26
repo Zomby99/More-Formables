@@ -1,4 +1,4 @@
-#Europe
+﻿#Europe
 	NGF_f = {		#North German Confederation
 
 		level = 3
@@ -74,6 +74,43 @@
 		form_effect = {
 			set_country_rank_effect = { rank = country_rank:rank_kingdom }
 			add_prestige = 10
+		}
+	}
+
+	ALP_f = {
+		level = 3
+		required_locations_fraction = 0.80
+		rule = plausible
+
+		capital_required = yes
+
+		potential = {
+		}
+
+		allow = {
+		}
+		
+		name = ALP
+		flag = ALP
+		adjective = ALP_ADJ
+		tag = ALP
+		color = map_ALP
+
+		areas = {
+			savoy_area provence_area western_switzerland_area eastern_switzerland_area central_switzerland_area tirol_area salzburg_area carinthia_area styria_area slovenia_area
+		}
+
+		provinces = {
+			belluno_province aosta_province ticino_province valtellina_province torino_province saluzzo_province friuli_province allgau_province alpenvorland_province
+			vicenza_province
+		}
+
+		locations = {
+			breno nozza lecco zogno clusone como varese arona domodossola varallo biella
+		}
+
+		form_effect = {
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
 		}
 	}
 
@@ -188,47 +225,76 @@
 	}
 
 	FRK_f = {		#Frankish Kingdom
-	level = 4
-	required_locations_fraction = 0.8
-	rule = plausible
+		level = 4
+		required_locations_fraction = 0.8
+		rule = plausible
 
-	potential = {
-		OR = {
-		culture = { has_culture_group = culture_group:french_group }
-		culture = culture:moselle_franconian
-		culture = culture:rhine_franconian
-		culture = culture:east_franconian
-		culture = culture:ripuarian_franconian
+		potential = {
+			OR = {
+			culture = { has_culture_group = culture_group:french_group }
+			culture = culture:moselle_franconian
+			culture = culture:rhine_franconian
+			culture = culture:east_franconian
+			culture = culture:ripuarian_franconian
+			}
+		}
+
+		allow = {
+
+		}
+
+		name = FRK
+		flag = FRK
+		adjective = FRK_ADJ
+		tag = FRK
+		color = map_FRK
+
+		regions = {
+			france_region north_german_region south_german_region
+		}
+
+		areas = {
+			catalonia_area liguria_area piemonte_area lombardy_area emilia_area veneto_area tuscany_area marche_area lazio_area navarre_area slovenia_area
+		}
+
+		provinces = {
+			barbastro_province huesca_province istria_province
+		}
+
+		form_effect = {
+			set_country_rank_effect = { rank = country_rank:rank_empire }
+		}
+		
+	}
+
+	YUG_f = {
+		level = 3
+		required_locations_fraction = 0.8
+		rule = plausible
+
+		potential = {
+			culture = { has_culture_group = culture_group:south_slavic_group }
+		}
+
+		name = YUG
+		flag = YUG
+		adjective = YUG_ADJ
+		tag = YUG
+		color = map_YUG
+
+		areas = {
+			croatia_area slavonia_area slovenia_area bosnia_area serbia_area bulgaria_area
+		}
+
+		provinces = {
+			burgas_province sliven_province zagore_province rhodopes_province pirin_province vardar_province prilep_province
+		}
+
+		form_effect = {
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+			add_prestige = 10
 		}
 	}
-
-	allow = {
-
-	}
-
-	name = FRK
-	flag = FRK
-	adjective = FRK_ADJ
-	tag = FRK
-	color = map_FRK
-
-	regions = {
-		france_region north_german_region south_german_region
-	}
-
-	areas = {
-		catalonia_area liguria_area piemonte_area lombardy_area emilia_area veneto_area tuscany_area marche_area lazio_area navarre_area slovenia_area
-	}
-
-	provinces = {
-		barbastro_province huesca_province istria_province
-	}
-
-	form_effect = {
-		set_country_rank_effect = { rank = country_rank:rank_empire }
-	}
-}
-
 #Africa
 
 	GCTH_f = {		#Greater Carthage
@@ -263,22 +329,224 @@
 		}
 	}
 
+	SAF = {
+		level = 2
+		required_locations_fraction = 0.6
+
+		rule = historical
+		capital_required = yes
+
+		potential = {
+		}
+
+		allow = {
+			religion.group = religion_group:christian
+		}
+
+		name = SAF
+		flag = SAF
+		adjective = SAF_ADJ
+		tag = SAF
+		color = map_SAF
+
+		regions = {
+			southern_africa_region
+		}
+
+		form_effect = {
+		}
+	}
+
 #Americas
-	#north america
-	#south america
+
+	BRAZ_f = {
+		level = 3
+		required_locations_fraction = 0.5
+		rule = historical
+
+		capital_required = yes
+
+		potential = {
+			OR = {
+				culture = { has_culture_group = culture_group:iberian_group }
+				religion.group = religion_group:christian
+			}
+		}
+
+		allow = {
+			OR = {			
+				culture ?= { has_culture_group = culture_group:iberian_group }
+				AND = {
+					culture = { is_culture_native_american = yes }
+					religion.group = religion_group:christian
+				}
+			}
+		}
+
+		name = BRAZ
+		flag = BRAZ
+		adjective = BRAZ_ADJ
+		tag = BRAZ
+		color = map_BRAZ
+
+		regions = {
+			brazil_region
+		}
+
+		form_effect = {
+		}
+
+	}
+
+	CUB_f = {
+		level = 1
+		required_locations_fraction = 0.6
+		rule = historical
+
+		capital_required = yes
+
+		potential = {
+		}
+
+		allow = {
+			religion.group = religion_group:christian
+		}
+
+		name = CUB
+		flag = CUB
+		adjective = CUB_ADJ
+		tag = CUB
+		color = map_CUB
+
+		areas = {
+			cuba_area
+		}
+
+		form_effect = {
+		}
+
+	}
+
+	CAF_f = {
+		Level = 2
+		required_locations_fraction = 0.6
+		rule = plausible
+
+		capital_required = yes
+
+		potential = {
+		}
+
+		allow = {
+			religion.group = religion_group:christian
+		}
+
+		name = CAF
+		flag = CAF
+		adjective = CAF_ADJ
+		tag = CAF
+		color = map_CAF
+
+		regions = {
+			central_america_region
+		}
+
+		form_effect = {
+		}
+	}
+
+	GCUL_f = {
+		level = 3
+		required_locations_fraction = 0.6
+		rule = plausible
+
+		capital_required = yes
+
+		potential = {
+		}
+
+		allow = {
+			religion.group = religion_group:christian
+		}
+
+		name = GCUL
+		flag = GCUL
+		adjective = GCUL_ADJ
+		tag = GCUL
+		color = map_GCUL
+
+		regions = {
+			colombia_region
+		}
+
+		areas = {
+			panama_area quitu_area
+		}
+	}
+
+	CARB_f = {
+		level = 2
+		required_locations_fraction = 0.6
+		rule = plausible
+
+		capital_required = yes
+
+		potential = {
+		}
+
+		allow = {
+			religion.group = religion_group:christian
+		}
+
+		name = CARB
+		flag = CARB
+		adjective = CARB_ADJ
+		tag = CARB
+		color = map_CARB
+
+		regions = {
+			caribbean_region
+		}
+
+		form_effect = {
+		}
+	}
+
 
 #Ozeania/Australia
 #Asia
+
+	CRU_f = {
+		level = 3
+		required_locations_fraction = 0.8
+		rule = plausible
+
+		potential = {
+			religion = religion:catholic
+		}
+
+		allow = {
+			owns = location:jerusalem
+		}
+
+		name = CRU
+		flag = CRU
+		adjective = CRU_ADJ
+		tag = CRU
+		color = map_CRU
+
+		areas = {
+			levant_area cilicia_area
+		}
+
+		form_effect = {
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		}
+	}
 #ideas/To-do
 	#south america (tier 4/5)
 	#north america (tier 4/5)
-	#brasil (tier 3)
-	#south africa (tier 2)
-	#kuba (tier 2)
-	#united caribean (tier 3)
 	#australia (tier 2)
-	#gran columbia (tier 3) / maybe la plata or peru-boliva
-	#maybe middle america (tier 3)
+	#maybe la plata or peru-boliva
 	#polenisan empire (tier 3/4) whole ozeania and historic polenisan territoryy (so from taiwan to easter island)
 	#celtic empire (tier 4/5) historic celtic land
-	#Alpine Confederation (tier 3)

@@ -5,4 +5,13 @@ colors = {
 	map_SGF = rgb { 0 180 255 }
 	map_ANGE = rgb { 200 50 150 }
 	map_FRK = rgb { 30 20 130 }
+	map_YUG = rgb { 40 50 150 }
+	map_BRAZ = rgb { 15 90 30 }
+	map_CUB = rgb { 200 50 30 }
+	map_CAF = rgb { 60 180 200 }
+	map_SAF = rgb { 222 125 60 }
+	map_GCUL = rgb { 200 150 30 }
+	map_CARB = rgb {227 195 11}
+	map_CRU = rgb { 255 255 255 }
+	map_ALP = rgb { 196 182 177 }
 }

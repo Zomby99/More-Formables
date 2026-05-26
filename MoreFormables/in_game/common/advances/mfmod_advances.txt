@@ -1,0 +1,96 @@
+# age_1_traditions (1337)
+
+# age_2_renaissance (1337-1437)
+
+land_of_the_mauntainpeople = { #Alpine Federation
+	age = age_3_discovery
+
+	potential ={
+		has_or_had_tag = ALP
+	}
+
+	mountains_proximity_impact = -0.5
+	hills_proximity_impact = -0.5
+	plateau_proximity_impact = -0.5
+
+	requires = paved_road_advance
+
+}
+# age_3_discovery (1437-1537)
+
+# age_4_reformation (1537-1637)
+
+restoration_of_the_holy_land = { #Crusader States
+	age = age_4_reformation
+
+	potential ={
+		has_or_had_tag = CRU
+	}
+
+	global_pop_conversion_speed_modifier = 0.1
+	global_pop_conversion_speed = 0.01
+
+	requires = confessionalism_advance
+}
+
+
+breaching_the_serra_do_mar = { #Brazil
+	age = age_4_reformation
+
+	potential ={
+		has_or_had_tag = BRAZ
+	}
+
+	mountains_proximity_impact = -0.33
+	hills_proximity_impact = -0.33
+	plateau_proximity_impact = -0.33
+
+	requires = chartered_companies
+}
+
+securing_the_frontier = { # my colonial nations
+	age = age_4_reformation
+
+	potential = {
+		OR = {
+			has_or_had_tag = BRAZ
+			has_or_had_tag = CUB
+			has_or_had_tag = CAF
+			has_or_had_tag = GCUL
+			has_or_had_tag = CARB
+			has_or_had_tag = MEX
+			has_or_had_tag = SAF
+		}
+	}
+
+	unlock_building = frontier_fort
+
+	requires = unlock_pinnace_advance
+}
+
+#	taming_the_jungle = { #colonial nations in the Americas
+#		age = age_4_reformation
+#
+#		potential ={
+#			OR = {
+#				has_or_had_tag = BRAZ
+#				has_or_had_tag = CUB
+#				has_or_had_tag = CAF
+#				has_or_had_tag = GCUL
+#				has_or_had_tag = CARB
+#				has_or_had_tag = MEX
+#			}
+#
+#		}
+#
+#		jungle_proximity_impact = -0.33
+#		forest_proximity_impact = -0.33
+#		woods_proximity_impact = -0.33
+#
+#		requires = unlock_pikeman_advance
+#
+#	}
+
+# age_5_absolutism (1637-1737)
+
+# age_6_revolutions (1737-1837)

@@ -1,0 +1,47 @@
+﻿frontier_fort = {
+	is_special = yes
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	
+	employment_size = castle_employment
+	category = defense_category
+
+	
+	rural_settlement = yes
+	build_time = government_build_time
+
+	country_potential = {
+		colonial_nation = yes
+	}
+	
+	location_potential = {
+		is_capital = no
+		
+		OR = {
+			has_river = yes
+			is_adjacent_to_lake = yes
+		}
+	}
+
+	unique_production_methods = {
+		frontier_fort_maintenance = {
+			lumber = 0.2
+			tools = 0.1
+			firearms = 0.2
+			weaponry = 0.2
+			tar = 0.1
+			category = building_maintenance
+		}
+
+	}
+
+	construction_demand = frontier_fort_construction
+
+	modifier = {
+		local_max_control = 0.10
+		local_garrison_size = 0.10
+		local_distance_from_capital_speed_propagation = 0.1
+	}
+	
+}

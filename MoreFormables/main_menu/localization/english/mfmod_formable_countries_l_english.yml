@@ -30,3 +30,41 @@
  FRK: "Francia"
  FRK_ADJ: "Franican"
  FRK_f: "Frankish Empire" 
+
+ YUG: "Yugoslavia"
+ YUG_ADJ: "Yugoslavian"
+ YUG_f: "Yugoslavia"
+ 
+ BRAZ: "Brazil"
+ BRAZ_ADJ: "Brazilian"
+ BRAZ_f: "Brazil"
+ 
+ CUB: "Cuba"
+ CUB_ADJ: "Cuban"
+ CUB_f: "Cuba"
+
+ CAF: "Central America"
+ CAF_ADJ: "Central American"
+ CAF_f: "Central American Federation"
+
+ SAF: "South Africa"
+ SAF_ADJ: "South African"
+ SAF_f: "South Africa"
+
+ GCUL: "Gran Colombia"
+ GCUL_ADJ: "Gran Colombian"
+ GCUL_f: "Gran Colombia"
+ 
+ CARB: "Caribbean Federation"
+ CARB_ADJ: "Caribbean"
+ CARB_f: "Caribbean Federation"
+
+ CRU: "Crusader States"
+ CRU_ADJ: "Crusader"
+ CRU_f: "Crusader States"
+ CRU_THE: "$common_string_prefix_article$"
+
+ ALP: "Alpine Federation"
+ ALP_ADJ: "Alpine"
+ ALP_f: "Alpine Federation"
+ ALP_THE: "$common_string_prefix_article$"

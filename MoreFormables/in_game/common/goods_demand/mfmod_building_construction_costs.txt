@@ -1,0 +1,4 @@
+﻿frontier_fort_construction = {
+	lumber = 2.5
+	category = building_construction
+}

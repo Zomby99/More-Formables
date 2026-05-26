@@ -30,3 +30,41 @@
  FRK: "Fränkisches Reich"
  FRK_ADJ: "Fränkisch"
  FRK_f: "Fränkisches Reich"
+
+ YUG: "Jugoslavien"
+ YUG_ADJ: "Jugoslavisch"
+ YUG_f: "Jugoslavien"
+
+ BRAZ: "Brasilien"
+ BRAZ_ADJ: "Brasilianisch"
+ BRAZ_f: "Brasilien"
+
+ CUB: "Kuba"
+ CUB_ADJ: "Kubanisch"
+ CUB_f: "Kuba"
+
+ CAF: "Mittelamerika"
+ CAF_ADJ: "Mittelamerikanisch"
+ CAF_f: "Mittelamerikanische Föderation"
+ 
+ SAF: "Südafrika"
+ SAF_ADJ: "Südafrikanisch"
+ SAF_f: "Südafrika"
+
+ GCUL: "Groß-Kolumbien"
+ GCUL_ADJ: "Groß-Kolumbianisch"
+ GCUL_f: "Groß-Kolumbien"
+
+ CARB: "Karibische Föderation"
+ CARB_ADJ: "Karibisch"
+ CARB_f: "Karibische Föderation"
+
+ CRU: "Kreuzfahrerstaaten"
+ CRU_ADJ: "Kreuzfahrerisch"
+ CRU_f: "Kreuzfahrerstaaten"
+ CRU_THE: "die "
+
+ ALP: "Alpenföderation"
+ ALP_ADJ: "Alpisch"
+ ALP_f: "Alpenföderation"
+ ALP_THE: "die "

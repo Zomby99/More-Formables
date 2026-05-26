@@ -40,3 +40,65 @@ FRK = {
 	}
 }
 
+YUG = {
+	flag_definition = {
+		coa = YUG
+		priority = 1
+	}
+}
+
+BRAZ = {
+	flag_definition = {
+		coa = BRAZ
+		priority = 1
+	}
+}
+
+CUB = {
+	flag_definition = {
+		coa = CUB
+		priority = 1
+	}
+}
+
+CAF = {
+	flag_definition = {
+		coa = CAF
+		priority = 1
+	}
+}
+
+SAF = {
+	flag_definition = {
+		coa = SAF
+		priority = 1
+	}
+}
+
+GCUL = {
+	flag_definition = {
+		coa = GCUL
+		priority = 1
+	}
+}
+
+CARB = {
+	flag_definition = {
+		coa = CARB
+		priority = 1
+	}
+}
+
+CRU = {
+	flag_definition = {
+		coa = CRU
+		priority = 1
+	}
+}
+
+ALP = {
+	flag_definition = {
+		coa = ALP
+		priority = 1
+	}
+}
